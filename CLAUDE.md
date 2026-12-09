@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**Flowlane** — a Kanban project-management web app built with Vite (plain JS, no framework; the only runtime package is `@supabase/supabase-js`). It was converted from the original single-file `kanban.html`, which is kept untouched as a legacy reference: **edit `index.html` / `src/` instead**. No tests, no git yet. The only external runtime dependency is Google Fonts (Inter, Sora).
+**Flowlane** — a Kanban project-management web app built with Vite (plain JS, no framework; the only runtime package is `@supabase/supabase-js`). It was converted from the original single-file `kanban.html`, which is kept untouched as a legacy reference: **edit `index.html` / `src/` instead**. No tests. Git remote: `origin` = github.com/basmaghanem-UX/HR-Automation (public, branch `main`). The only external runtime dependency is Google Fonts (Inter, Sora).
 
 ```powershell
 npm install
